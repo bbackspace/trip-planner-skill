@@ -1,5 +1,7 @@
 # Trip & Road-Trip Planner Skill
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 An [Agent Skill](https://agentskills.io) for planning, stress-testing, replanning, and tracking multi-day trips and self-drive road trips—with zero required API keys, portable offline exports, and formula-safe Google Sheets synchronization.
 
 ## What It Does
@@ -36,6 +38,7 @@ Designed to work alongside a `gsheets` CLI skill: reads formulas first (`--value
 
 ```text
 trip-planner-skill/
+├── LICENSE                            # MIT + No Capture License (MITNC-1.1)
 ├── SKILL.md                           # Main skill instructions & workflow
 ├── references/
 │   ├── deliverables-guide.md          # KML, ICS, and single-file HTML export specs
@@ -70,3 +73,7 @@ If you manage your trip in Google Sheets, you can fill in the **Example Workbook
 Inspired by and combining ideas from:
 - [`Waybox-AI/roadtrip-skill`](https://github.com/Waybox-AI/roadtrip-skill) — road-trip feasibility discipline and safety checks
 - [`skywain/trip-planner-skill`](https://github.com/skywain/trip-planner-skill) — live-verified scheduling and portable deliverables
+
+## License
+
+Licensed under the **MIT + No Capture License (MITNC-1.1)** (`LicenseRef-MITNC-1.1`, source-available). See [`LICENSE`](./LICENSE) for full terms.
